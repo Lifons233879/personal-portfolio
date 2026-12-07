@@ -1,36 +1,45 @@
-# Personal Portfolio + Blog
+# Personal Portfolio
 
-既存の白・黒・青のポートフォリオに、JekyllベースのブログとPages CMSの編集画面を追加した構成です。
+プログラミングやデジタル表現を通じて制作した作品を紹介する、個人ポートフォリオサイトです。
 
-## 追加されたもの
+## 🌐 サイト
 
-- `blog/`：記事一覧とカテゴリー絞り込み
-- `_layouts/`：ブログ・記事ページの共通レイアウト
-- `_posts/`：記事ファイル（Markdown）
-- `.pages.yml`：Pages CMSの編集画面設定
-- `assets/js/blog.js`：カテゴリー絞り込み
-- `assets/images/blog/`：記事画像の保存先
+**公開サイト：** https://lifons233879.github.io/personal-portfolio/
 
-## GitHub Pages
+## 📖 概要
 
-リポジトリ名が `personal-portfolio` である前提で `_config.yml` の `baseurl` を `/personal-portfolio` にしています。リポジトリ名が異なる場合は、その値を実際のリポジトリ名に変更してください。
+このサイトでは、プログラミングによる開発やゲーム制作、デジタルコンテンツの制作など、これまでの活動や作品を紹介しています。
 
-GitHubの Settings → Pages で Branch `main` / Folder `/(root)` を選択します。GitHub PagesはJekyllを使ってMarkdown記事をHTMLに変換します。
+制作物をまとめて公開することで、自分の興味や取り組み、技術的な学習成果を伝えることを目的としています。
 
-## ブラウザから記事を編集する
+## 🛠 使用技術
 
-1. https://app.pagescms.org/ を開き、GitHubでサインインします。
-2. Pages CMSのGitHub Appに、対象リポジトリへのアクセスを許可します。
-3. `personal-portfolio` リポジトリを開き、`main` ブランチを選択します。
-4. `.pages.yml` を読み込み、`ブログ記事` コレクションを開きます。
-5. 記事を作成・編集し、画像を挿入して保存します。保存内容はGitHubにコミットされ、Pagesの再ビルド後に公開サイトへ反映されます。
+- HTML
+- CSS
+- JavaScript
+- GitHub Pages
 
-## 下書きと公開
+## 🎨 主なコンテンツ
 
-- `公開する` をOFFにすると `published: false` になり、サイトに表示されません。
-- 公開するときはONにして保存します。
-- リポジトリがPublicの場合、下書きの内容もGitHub上のソースファイルとして閲覧できる可能性があります。公開前の秘密情報は保存しないでください。
+- **ABOUT** — 制作者の紹介
+- **WORKS** — 制作した作品の紹介
+- **BLOG** — 関連記事への案内
+- **LINKS** — 関連サイトや外部リンク
 
-## 注意
+## 🚀 公開方法
 
-Pages CMSはGitHubアカウントで認証し、リポジトリへ直接変更を保存する外部編集画面です。初回にGitHub Appのアクセス許可が必要です。
+本サイトは GitHub Pages を利用して公開しています。
+
+ソースコードは以下のリポジトリで確認できます。
+
+https://github.com/Lifons233879/personal-portfolio
+
+## 👤 制作者
+
+**Lifons**
+
+プログラミング、ゲーム制作、デジタルアート、音楽制作などに取り組んでいます。
+
+---
+
+© Lifons
